@@ -1,0 +1,38 @@
+.signup {
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(24, 24, 24, 0.1);
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-image:linear-gradient(to right, black 0%,white, black 100%);
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 90%;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 95%;
+            padding: 10px;
+            background-color:gray;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="button"]:hover {
+            background-color: green;
+            transition: ease-in-out 0.3s;
+        }
+        button[type="cancel"]:hover {
+            background-color: red;
+            transition: ease-in-out 0.3s;
+        }
